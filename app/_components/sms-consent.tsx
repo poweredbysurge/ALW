@@ -6,8 +6,9 @@
  * taken is that the two policy URLs are anchors; their visible text is still
  * the full URL, so the literal string a reviewer looks for is intact.
  *
- * It renders wherever the number is published or collected: the site footer,
- * under the consultation form, and in both policy pages.
+ * It renders where the number is collected: under the consultation form on the
+ * homepage, and in both policy pages. The footer copy was removed at the
+ * client's request in December 2026 because it repeated the one by the form.
  */
 export function SmsConsent({ className = '' }: { className?: string }) {
   return (

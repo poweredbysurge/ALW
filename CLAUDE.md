@@ -130,6 +130,13 @@ and not adopted; it lives in the initial commit if it is ever wanted back.
 - `/robots.txt`, `/sitemap.xml` — generated from `app/robots.ts` and
   `app/sitemap.ts`; both read `NEXT_PUBLIC_SITE_URL`.
 
+The My Approach, About, Fees & Insurance and FAQ sections came off the
+homepage in December 2026 and will return as their own pages. They are kept,
+with current copy ($225 session fee, Aetna and United Healthcare accepted), in
+`app/_components/page-sections.tsx`; their styles are still in `globals.css`.
+The services band photo is the client's poppies image, served locally from
+`public/images/`.
+
 The design-review routes under `/preview` were removed once the palette and hero
 were settled. They are in the initial commit if a future review needs them.
 
@@ -182,7 +189,4 @@ the client rather than deciding it here.
 - **Decide how consultation messages are handled.** See the note below.
 - Set `NEXT_PUBLIC_SITE_URL` in Vercel — it backs `metadataBase`, the canonical
   link, and OG tags.
-- **The services band photo is hotlinked from Unsplash** in `globals.css`. It
-  works, but it is a third-party dependency with no licence record for the
-  client. Replace it with a licensed local asset before launch.
 - Footer links to Privacy / Terms / Accessibility have no destination pages.
