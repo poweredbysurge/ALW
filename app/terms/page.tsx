@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/terms' },
 };
 
-const UPDATED = 'October 21, 2026';
+const UPDATED = 'December 1, 2026';
 
 export default function TermsPage() {
   return (
@@ -95,9 +95,9 @@ export default function TermsPage() {
       <section>
         <h2>The consultation form</h2>
         <p>
-          Sending the form is an enquiry, not a booking. Replies usually come within one to two
-          business days. Please do not use the form for urgent matters; see the emergency notice
-          at the top of this page.
+          The contact form is hosted by SimplePractice and linked from this website. Sending it is
+          an enquiry, not a booking. Replies usually come within one to two business days. Please
+          do not use the form for urgent matters; see the emergency notice at the top of this page.
         </p>
       </section>
 
@@ -105,9 +105,9 @@ export default function TermsPage() {
         <h2>Fees</h2>
         <p>
           Current rates are published on the website and may change. The rate that applies to you
-          is the one confirmed in your treatment agreement. Aligned Within is currently a
-          private-pay practice; insurance arrangements in progress are described on the site and
-          take effect only once they are live.
+          is the one confirmed in your treatment agreement. Aligned Within accepts the
+          insurance plans listed on the Fees &amp; Insurance page; plans marked as coming soon take
+          effect only once they are live.
         </p>
       </section>
 

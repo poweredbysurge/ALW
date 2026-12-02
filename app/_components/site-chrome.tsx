@@ -10,6 +10,13 @@ import { Experience } from '../experience';
  * content pages. Services is a homepage section, so its tab points at an
  * anchor on "/"; the rest are pages of their own.
  */
+/**
+ * The practice's contact form, hosted by SimplePractice. Enquiries can carry
+ * health information, so they go straight into SimplePractice (covered by its
+ * BAA with the practice) rather than through email on this site.
+ */
+export const CONTACT_URL = 'https://ellie-wheeler.clientsecure.me/contact-widget';
+
 export const navItems = [
   { label: 'About', href: '/about' },
   { label: 'Areas of Focus', href: '/areas-of-focus' },
@@ -57,9 +64,9 @@ export function ConsultCta() {
         </p>
       </div>
       <div className="flex flex-col items-start gap-5 md:items-end" data-reveal>
-        <Link className="button button--dark" href="/#consultation">
+        <a className="button button--dark" href={CONTACT_URL} target="_blank" rel="noopener noreferrer">
           Request a free consultation <span aria-hidden="true">↗</span>
-        </Link>
+        </a>
         <p className="m-0 text-[16px]">
           Prefer to talk? Call{' '}
           <a className="underline underline-offset-[3px]" href="tel:+16193049955">(619) 304-9955</a>.
