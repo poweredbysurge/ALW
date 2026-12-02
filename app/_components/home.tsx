@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 import { EarthIcon, FireIcon, WaterIcon, WindIcon } from './focus-icons';
 import { SiteFooter, SiteHeader } from './site-chrome';
@@ -6,16 +7,6 @@ import { SmsConsent } from './sms-consent';
 import { SunMark } from './sun-mark';
 
 import { ConsultationForm, Experience } from '../experience';
-
-const focusAreas = [
-  'Anxiety and depression',
-  'Complex trauma and PTSD',
-  'OCD and intrusive thought patterns',
-  'Identity development and exploration',
-  'Relationship challenges, endings, and disconnection',
-  'Major life transitions and adjustment',
-  'Substance use and recovery',
-];
 
 export function Home() {
   return (
@@ -71,19 +62,6 @@ export function Home() {
           <h2>Support for what feels<br /><em>tender, stuck, or changing.</em></h2>
           <p>We can begin with what is most present. You do not need a perfect explanation for what you are feeling.</p>
         </div>
-        <div className="mb-20 grid gap-6 border-t border-line-soft pt-10 md:grid-cols-[.65fr_2.3fr] md:gap-[5vw]" data-reveal>
-          <h3 className="m-0 font-body text-xs font-semibold uppercase tracking-[.14em] text-ink">What I help with</h3>
-          <ul className="m-0 grid list-none gap-x-10 gap-y-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
-            {focusAreas.map((area) => (
-              <li
-                key={area}
-                className="relative pl-6 text-[17px] leading-normal text-ink-soft before:absolute before:top-[.55em] before:left-0 before:size-[7px] before:rounded-full before:border before:border-gold before:content-['']"
-              >
-                {area}
-              </li>
-            ))}
-          </ul>
-        </div>
         <div className="treatment-list">
           <article data-reveal style={{ '--delay': '0ms' } as React.CSSProperties}>
             <span className="treatment-icon"><EarthIcon className="size-10" /></span>
@@ -110,6 +88,9 @@ export function Home() {
             <a href="#consultation">Find support through change <span aria-hidden="true">↗</span></a>
           </article>
         </div>
+        <Link className="text-link text-link--rule mt-14" href="/areas-of-focus">
+          See all areas of focus <span aria-hidden="true">↗</span>
+        </Link>
       </section>
 
       <section className="sunlit-services section-pad" id="services">

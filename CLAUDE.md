@@ -128,7 +128,7 @@ and not adopted; it lives in the initial commit if it is ever wanted back.
 
 - `/` — the homepage: hero, Areas of Focus (`#treatments`), Services
   (`#services`) and the consultation form (`#consultation`).
-- `/about`, `/my-approach`, `/fees`, `/faq` — content pages, framed by
+- `/about`, `/areas-of-focus`, `/my-approach`, `/fees`, `/faq` — content pages, framed by
   `PageShell` in `app/_components/site-chrome.tsx`.
 - `/privacy`, `/terms` — policy pages in their own lean `LegalShell`.
 - `/robots.txt`, `/sitemap.xml` — generated from `app/robots.ts` and
@@ -136,8 +136,10 @@ and not adopted; it lives in the initial commit if it is ever wanted back.
   sitemap.
 
 The header tabs, footer and closing consultation band are shared from
-`site-chrome.tsx`; edit the menu in `navItems` there. Areas of Focus and
-Services are homepage anchors, the other four tabs are pages. Below 1180px the
+`site-chrome.tsx`; edit the menu in `navItems` there. Services is a homepage
+anchor; the other five tabs are pages. The homepage keeps a short Areas of
+Focus section (the four areas with element icons) that links to the full
+`/areas-of-focus` page, where each area has its own alternating row. Below 1180px the
 tabs drop to a second, sideways-scrolling row under the brand.
 
 The services band photo is the client's poppies image, served locally from

@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
   return [
     { url: SITE_URL, lastModified, changeFrequency: 'monthly', priority: 1 },
+    { url: `${SITE_URL}/areas-of-focus`, lastModified, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/about`, lastModified, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/my-approach`, lastModified, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/fees`, lastModified, changeFrequency: 'monthly', priority: 0.7 },

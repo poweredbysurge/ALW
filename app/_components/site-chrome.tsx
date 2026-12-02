@@ -7,12 +7,12 @@ import { Experience } from '../experience';
 
 /**
  * Header, footer and closing consultation band shared by the homepage and the
- * content pages. Areas of Focus and Services are homepage sections, so their
- * tabs point at anchors on "/"; the rest are pages of their own.
+ * content pages. Services is a homepage section, so its tab points at an
+ * anchor on "/"; the rest are pages of their own.
  */
 export const navItems = [
   { label: 'About', href: '/about' },
-  { label: 'Areas of Focus', href: '/#treatments' },
+  { label: 'Areas of Focus', href: '/areas-of-focus' },
   { label: 'Services', href: '/#services' },
   { label: 'My Approach', href: '/my-approach' },
   { label: 'Fees & Insurance', href: '/fees' },
@@ -81,7 +81,7 @@ export function SiteFooter() {
       <div>
         <p className="footer-label">Practice</p>
         <Link href="/about">About</Link>
-        <Link href="/#treatments">Areas of Focus</Link>
+        <Link href="/areas-of-focus">Areas of Focus</Link>
         <Link href="/#services">Services</Link>
         <Link href="/my-approach">My Approach</Link>
       </div>
