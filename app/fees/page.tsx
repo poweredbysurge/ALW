@@ -58,6 +58,10 @@ export default function FeesPage() {
                 <span className="status">Coming soon</span>
               </li>
             </ul>
+            <h3 className="mt-10 mb-2 font-display text-[19px] font-normal">Out-of-network coverage</h3>
+            <p className="m-0 max-w-[60ch] text-[16px] text-ink-soft">
+              A superbill is a detailed receipt of your sessions, with the codes insurance companies need, that you can submit to your plan for out-of-network benefits. A superbill can be provided upon request so you may seek reimbursement. Reimbursement is not guaranteed and depends on your specific plan.
+            </p>
           </div>
         </div>
       </section>
