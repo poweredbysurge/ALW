@@ -39,22 +39,19 @@ export default function ApproachPage() {
         <h2 className="mb-8 font-body text-xs font-semibold tracking-[.14em] text-ink uppercase">Approaches I draw from</h2>
         <div className="modality-cards">
           <article data-reveal>
-            <i aria-hidden="true">1</i>
+            <p className="mt-0 mb-12 min-h-0 font-display text-[24px] leading-tight font-light text-sage italic">Understand the roots</p>
             <h3>Psychodynamic Therapy</h3>
             <p>We notice how earlier relationships and experiences live in the present, bringing the unseen into view so you can respond with greater freedom.</p>
-            <span>Understand the roots</span>
           </article>
           <article data-reveal>
-            <i aria-hidden="true">2</i>
+            <p className="mt-0 mb-12 min-h-0 font-display text-[24px] leading-tight font-light text-sage italic">Live by your values</p>
             <h3>Acceptance & Commitment Therapy</h3>
             <p>ACT helps you make room for difficult inner experiences while choosing actions grounded in what matters most to you.</p>
-            <span>Live by your values</span>
           </article>
           <article data-reveal>
-            <i aria-hidden="true">3</i>
+            <p className="mt-0 mb-12 min-h-0 font-display text-[24px] leading-tight font-light text-sage italic">Expand your life</p>
             <h3>Exposure & Response Prevention</h3>
             <p>ERP is a proven approach for OCD that helps you practice meeting uncertainty without returning to compulsions.</p>
-            <span>Expand your life</span>
           </article>
         </div>
       </section>
