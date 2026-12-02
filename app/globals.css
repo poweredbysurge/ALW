@@ -28,7 +28,7 @@
   --color-gold: #dfa35b;
   --color-gold-bright: #e7b374;
   --color-gold-soft: #efc98a;
-  --color-sage: #6c8c84;
+  --color-sage: #58726b; /* deepened Dec 2026 from #6c8c84: clears 4.5:1 on paper and sand */
   --color-sage-soft: #9db2ad;
 
   /* Pale accents : the versions to use on any dark ground (ink or ink-soft).
@@ -225,6 +225,8 @@
   .sunlit-consult .consult-form { padding-top: 10px; }
   .sunlit-consult .consult-form input, .sunlit-consult .consult-form textarea { border-bottom-color: color-mix(in srgb, var(--color-ink) 50%, transparent); }
   .sunlit-consult .form-submit p { color: var(--color-clay-deep); }
+  /* No sage clears 4.5:1 on gold, so the label on the gold band is ink. */
+  .sunlit-consult .eyebrow { color: var(--color-ink); }
   .sunlit-faq { display: grid; grid-template-columns: .72fr 1.28fr; gap: 10vw; padding-top: 140px; padding-bottom: 150px; background: var(--color-sand); }
   .sunlit-faq .section-heading h1, .sunlit-faq .section-heading h2 { margin-top: 24px; }
   .sunlit-faq .section-heading .text-link { margin-top: 20px; }

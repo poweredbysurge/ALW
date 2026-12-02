@@ -41,17 +41,17 @@ export default function ApproachPage() {
           <article data-reveal>
             <p className="mt-0 mb-12 min-h-0 font-body text-[13px] leading-snug font-semibold tracking-[.2em] text-sage uppercase">Understand the roots</p>
             <h3>Psychodynamic Therapy</h3>
-            <p>We notice how earlier relationships and experiences live in the present, bringing the unseen into view so you can respond with greater freedom.</p>
+            <p>We notice how earlier relationships and experiences live in the present, bringing the unseen into view so you can respond with greater freedom. Put simply, it is a way of getting curious about why you feel and react the way you do. Many of our patterns made sense once, perhaps in childhood or during a hard season, and quietly carried on. Understanding where they come from gives you more choice about how you want to live now.</p>
           </article>
           <article data-reveal>
             <p className="mt-0 mb-12 min-h-0 font-body text-[13px] leading-snug font-semibold tracking-[.2em] text-sage uppercase">Live by your values</p>
             <h3>Acceptance & Commitment Therapy</h3>
-            <p>ACT helps you make room for difficult inner experiences while choosing actions grounded in what matters most to you.</p>
+            <p>ACT helps you make room for difficult inner experiences while choosing actions grounded in what matters most to you. Rather than fighting anxious thoughts or painful feelings, you learn to notice them without letting them run the show. Then we get clear on what you truly care about and take small, real steps in that direction. Think of it as learning to carry what is hard while still moving toward a life that feels like yours.</p>
           </article>
           <article data-reveal>
             <p className="mt-0 mb-12 min-h-0 font-body text-[13px] leading-snug font-semibold tracking-[.2em] text-sage uppercase">Expand your life</p>
             <h3>Exposure & Response Prevention</h3>
-            <p>ERP is a proven approach for OCD that helps you practice meeting uncertainty without returning to compulsions.</p>
+            <p>ERP is a proven approach for OCD that helps you practice meeting uncertainty without returning to compulsions. OCD convinces you that a ritual, a check, or a bit of reassurance will make the fear go away, but each time it only makes the cycle stronger. In ERP, we gradually face what triggers the fear, at a pace you agree to, while practicing not responding the old way. Over time, you learn that you can handle the discomfort, and the fear begins to lose its grip.</p>
           </article>
         </div>
       </section>
