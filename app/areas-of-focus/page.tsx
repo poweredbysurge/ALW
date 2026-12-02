@@ -5,7 +5,7 @@ import { PageShell } from '../_components/site-chrome';
 export const metadata: Metadata = {
   title: 'Areas of Focus',
   description:
-    'Therapy in San Diego for anxiety and depression, complex trauma and PTSD, OCD, identity, relationships, life transitions, and substance use and recovery.',
+    'Therapy in San Diego for anxiety and depression, complex trauma and PTSD, OCD, identity, relationships, life transitions, ADHD and neurodiversity, and substance use and recovery.',
   alternates: { canonical: '/areas-of-focus' },
 };
 
@@ -38,6 +38,10 @@ const areas = [
   {
     title: 'Major Life Transitions & Adjustment',
     body: 'Even welcome changes, like starting college or graduate school, a new career, a move, or becoming a parent, can unsettle your sense of who you are. Losses and unexpected changes can leave you feeling unmoored. Therapy gives you space to grieve what is ending, make sense of what is beginning, and find your footing. Together, we help you move through change in a way that reflects your own values.',
+  },
+  {
+    title: 'ADHD & Neurodiversity',
+    body: 'ADHD and other forms of neurodivergence can mean a brain that works differently, not a brain that is broken. You might struggle with focus, time, or follow-through, feel easily overwhelmed, or carry years of being told you were not trying hard enough. Therapy offers a neurodiversity-affirming space to understand how your mind works and to let go of some of that shame. Together, we build practical strategies that fit the way you think, so daily life feels more manageable and more like your own.',
   },
   {
     title: 'Substance Use & Recovery',
