@@ -33,13 +33,13 @@ export const metadata: Metadata = {
     siteName: 'Aligned Within',
     title: TITLE,
     description: DESCRIPTION,
-    images: [{ url: '/og.png', width: 1792, height: 932, alt: 'Aligned Within. Nature meets calm therapy.' }],
+    images: [{ url: '/og-v2.png', width: 1200, height: 630, alt: 'Aligned Within. Heal. Grow. Align.' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: TITLE,
     description: DESCRIPTION,
-    images: ['/og.png'],
+    images: ['/og-v2.png'],
   },
   icons: { icon: '/favicon.svg' },
 };
