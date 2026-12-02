@@ -1,21 +1,11 @@
 import Image from 'next/image';
-import Link from 'next/link';
-import Script from 'next/script';
 
 import { OpenLoopIcon, PathIcon, SelfIcon, SproutIcon } from './focus-icons';
+import { SiteFooter, SiteHeader } from './site-chrome';
 import { SmsConsent } from './sms-consent';
 import { SunMark } from './sun-mark';
 
 import { ConsultationForm, Experience } from '../experience';
-
-// About, My Approach, Fees & Insurance and FAQ come back as their own pages.
-// Their sections are kept, ready to use, in page-sections.tsx.
-const nav = [
-  ['Home', '#main-content'],
-  ['Areas of Focus', '#treatments'],
-  ['Services', '#services'],
-  ['Contact', '#consultation'],
-];
 
 const focusAreas = [
   'Anxiety and depression',
@@ -33,18 +23,7 @@ export function Home() {
       <Experience />
       <a className="skip-link" href="#main-content">Skip to content</a>
 
-      <header className="site-nav">
-        <a className="site-brand" href="#main-content" aria-label="Aligned Within home">
-          <span className="site-brand__mark">
-            <SunMark title="Aligned Within" />
-          </span>
-          <span><b>Aligned Within</b><small>Ellie Wheeler, Psy.D.</small></span>
-        </a>
-        <nav aria-label="Primary navigation">
-          {nav.map(([label, href]) => <a key={label} href={href}>{label}</a>)}
-        </nav>
-        <a className="button button--primary button--small" href="#consultation">Free consultation</a>
-      </header>
+      <SiteHeader />
 
       <section className="sunlit-hero sunlit-hero--portrait" id="main-content">
         <div className="sunlit-hero__wash" aria-hidden="true" />
@@ -168,25 +147,7 @@ export function Home() {
         </div>
       </section>
 
-      <footer className="sunlit-footer" id="footer">
-        <div className="footer-brand"><SunMark /><h2>Aligned Within</h2><p>Ellie Wheeler, Psy.D.<br />Clinical Psychologist</p></div>
-        <div><p className="footer-label">Practice</p><a href="#treatments">Areas of Focus</a><a href="#services">Services</a></div>
-        <div><p className="footer-label">Visit</p><p>4305 Gesner St<br />San Diego, CA 92117</p><p>Telehealth throughout California</p><a href="tel:+16193049955">(619) 304-9955</a></div>
-        <div><p className="footer-label">Begin</p><a href="#consultation">Free consultation</a></div>
-        <div className="footer-verify">
-          {/* Professional verification provided by Psychology Today */}
-          <a href="https://www.psychologytoday.com/profile/1817168" className="sx-verified-seal" />
-          <Script
-            id="psychology-today-seal"
-            src="https://member.psychologytoday.com/verified-seal.js"
-            strategy="lazyOnload"
-            data-badge="10"
-            data-id="1817168"
-            data-code="aHR0cHM6Ly93d3cucHN5Y2hvbG9neXRvZGF5LmNvbS9hcGkvdmVyaWZpZWQtc2VhbC9zZWFscy8xMC9wcm9maWxlLzE4MTcxNjg/Y2FsbGJhY2s9c3hjYWxsYmFjaw=="
-          />
-        </div>
-        <div className="footer-bottom"><span>© 2026 Aligned Within Psychology. All rights reserved.</span><span className="footer-legal-links"><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></span><span>Therapy is not emergency care.</span></div>
-      </footer>
+      <SiteFooter />
     </main>
   );
 }

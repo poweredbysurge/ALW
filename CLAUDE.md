@@ -126,14 +126,20 @@ and not adopted; it lives in the initial commit if it is ever wanted back.
 
 ## Routes
 
-- `/` — the homepage, and currently the only page.
+- `/` — the homepage: hero, Areas of Focus (`#treatments`), Services
+  (`#services`) and the consultation form (`#consultation`).
+- `/about`, `/my-approach`, `/fees`, `/faq` — content pages, framed by
+  `PageShell` in `app/_components/site-chrome.tsx`.
+- `/privacy`, `/terms` — policy pages in their own lean `LegalShell`.
 - `/robots.txt`, `/sitemap.xml` — generated from `app/robots.ts` and
-  `app/sitemap.ts`; both read `NEXT_PUBLIC_SITE_URL`.
+  `app/sitemap.ts`; both read `NEXT_PUBLIC_SITE_URL`. Add new pages to the
+  sitemap.
 
-The My Approach, About, Fees & Insurance and FAQ sections came off the
-homepage in December 2026 and will return as their own pages. They are kept,
-with current copy ($225 session fee, Aetna and United Healthcare accepted), in
-`app/_components/page-sections.tsx`; their styles are still in `globals.css`.
+The header tabs, footer and closing consultation band are shared from
+`site-chrome.tsx`; edit the menu in `navItems` there. Areas of Focus and
+Services are homepage anchors, the other four tabs are pages. Below 1180px the
+tabs drop to a second, sideways-scrolling row under the brand.
+
 The services band photo is the client's poppies image, served locally from
 `public/images/`.
 

@@ -1,0 +1,63 @@
+import type { Metadata } from 'next';
+
+import { PageShell } from '../_components/site-chrome';
+
+export const metadata: Metadata = {
+  title: 'My Approach',
+  description:
+    'An integrative, evidence-based approach to therapy in San Diego, drawing on psychodynamic therapy, Acceptance and Commitment Therapy, and ERP.',
+  alternates: { canonical: '/my-approach' },
+};
+
+const body = 'mb-6 text-[18px] text-ink-soft';
+
+export default function ApproachPage() {
+  return (
+    <PageShell current="/my-approach">
+      <section className="sunlit-modalities section-pad">
+        <div className="mb-20 grid gap-10 md:grid-cols-[.9fr_1.1fr] md:gap-[6vw]">
+          <div className="modalities-intro mb-0! w-auto!" data-reveal>
+            <p className="eyebrow">My approach</p>
+            <h1>Depth and direction,<br />held together.</h1>
+          </div>
+          <div className="md:pt-12" data-reveal>
+            <p className="mb-8 font-display text-[24px] leading-[1.45] font-light text-ink italic">
+              My role is not to tell you who to be. It is to offer a thoughtful, collaborative, and client-centered relationship where we can build insight into what is happening beneath the surface, loosen what no longer serves you, and help your outer life feel more aligned with your inner one.
+            </p>
+            <p className={body}>
+              Together, we can turn that insight into meaningful action and create changes that feel authentic to who you are and how you want to live.
+            </p>
+            <p className={body}>
+              My approach is integrative and grounded in evidence-based therapy. I draw primarily from psychodynamic therapy and Acceptance and Commitment Therapy (ACT), while incorporating relational, mindfulness-based, and mind-body approaches. I believe our experiences are shaped not only by our thoughts and emotions, but also by our relationships, histories, and the ways we experience the world through our bodies.
+            </p>
+            <p className={body}>
+              I value creating a therapeutic space that feels warm, authentic, and accepting, where you can explore difficult experiences, develop a deeper understanding of yourself, and move toward meaningful change at a pace that feels right for you.
+            </p>
+          </div>
+        </div>
+
+        <h2 className="mb-8 font-body text-xs font-semibold tracking-[.14em] text-ink uppercase">Approaches I draw from</h2>
+        <div className="modality-cards">
+          <article data-reveal>
+            <i aria-hidden="true">1</i>
+            <h3>Psychodynamic Therapy</h3>
+            <p>We notice how earlier relationships and experiences live in the present, bringing the unseen into view so you can respond with greater freedom.</p>
+            <span>Understand the roots</span>
+          </article>
+          <article data-reveal>
+            <i aria-hidden="true">2</i>
+            <h3>Acceptance & Commitment Therapy</h3>
+            <p>ACT helps you make room for difficult inner experiences while choosing actions grounded in what matters most to you.</p>
+            <span>Live by your values</span>
+          </article>
+          <article data-reveal>
+            <i aria-hidden="true">3</i>
+            <h3>Exposure & Response Prevention</h3>
+            <p>ERP is a proven approach for OCD that helps you practice meeting uncertainty without returning to compulsions.</p>
+            <span>Expand your life</span>
+          </article>
+        </div>
+      </section>
+    </PageShell>
+  );
+}
