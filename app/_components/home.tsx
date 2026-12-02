@@ -1,6 +1,6 @@
 import Image from 'next/image';
 
-import { OpenLoopIcon, PathIcon, SelfIcon, SproutIcon } from './focus-icons';
+import { EarthIcon, FireIcon, WaterIcon, WindIcon } from './focus-icons';
 import { SiteFooter, SiteHeader } from './site-chrome';
 import { SmsConsent } from './sms-consent';
 import { SunMark } from './sun-mark';
@@ -86,25 +86,25 @@ export function Home() {
         </div>
         <div className="treatment-list">
           <article data-reveal style={{ '--delay': '0ms' } as React.CSSProperties}>
-            <span className="treatment-icon"><SproutIcon className="size-10" /></span>
+            <span className="treatment-icon"><EarthIcon className="size-10" /></span>
             <h3>Trauma &amp; Healing</h3>
             <p>Trauma can leave you braced for danger, whether it came from one experience or unfolded over time. Trauma therapy offers a steady place to understand these patterns, build a sense of safety, and reconnect with parts of yourself that had to go quiet.</p>
             <a href="#consultation">Learn about trauma therapy <span aria-hidden="true">↗</span></a>
           </article>
           <article data-reveal style={{ '--delay': '90ms' } as React.CSSProperties}>
-            <span className="treatment-icon"><OpenLoopIcon className="size-10" /></span>
+            <span className="treatment-icon"><WaterIcon className="size-10" /></span>
             <h3>OCD</h3>
             <p>Intrusive thoughts and compulsions can make your world feel painfully small. OCD therapy helps you relate differently to uncertainty, loosen the cycle, and make more room for the life you value.</p>
             <a href="#consultation">Ask about OCD therapy <span aria-hidden="true">↗</span></a>
           </article>
           <article data-reveal style={{ '--delay': '180ms' } as React.CSSProperties}>
-            <span className="treatment-icon"><SelfIcon className="size-10" /></span>
+            <span className="treatment-icon"><FireIcon className="size-10" /></span>
             <h3>Identity &amp; Self-Discovery</h3>
             <p>Sometimes the roles, expectations, and identities we’ve carried can make it difficult to know what truly feels like you. Together, we can explore your identity, including gender, sexuality, values, and purpose, with curiosity and create a life that feels more authentic to who you are.</p>
             <a href="#consultation">Begin the conversation <span aria-hidden="true">↗</span></a>
           </article>
           <article data-reveal style={{ '--delay': '270ms' } as React.CSSProperties}>
-            <span className="treatment-icon"><PathIcon className="size-10" /></span>
+            <span className="treatment-icon"><WindIcon className="size-10" /></span>
             <h3>Life Transitions &amp; Adjustment</h3>
             <p>Relationship endings, disconnection, recovery, starting college, graduate school, or university, and other major changes can unsettle your sense of self. Therapy creates space to grieve what is ending, find your footing, and move forward by your own values.</p>
             <a href="#consultation">Find support through change <span aria-hidden="true">↗</span></a>
