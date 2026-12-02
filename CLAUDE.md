@@ -51,7 +51,7 @@ token — don't inline a hex.
 | `--color-gold` | `#dfa35b` | Action colour — buttons, brand mark, consult band |
 | `--color-gold-bright` | `#e7b374` | Gold button hover |
 | `--color-gold-soft` | `#efc98a` | Focus rings, hero light wash |
-| `--color-sage` | `#6c8c84` | Section labels on light grounds |
+| `--color-sage` | `#58726b` | Section labels on light grounds (deepened Dec 2026 from `#6c8c84`) |
 | `--color-sage-soft` | `#9db2ad` | Sage variant (legacy; prefer `sage-pale` on dark) |
 | `--color-sage-pale` | `#cfe4dc` | **Section labels on any dark ground** |
 | `--color-gold-pale` | `#f7e0b0` | **Gold accents on any dark ground** |
@@ -108,11 +108,19 @@ request and trips `@next/next/no-page-custom-font`.
 
 ## Known accessibility gaps
 
-Carried over from the approved palette; all on light grounds. Fixing them means
-darkening sage, which is a client decision that has not been made.
+One remains, on a light ground:
 
 | Element | Pairing | Ratio | Needs |
 | --- | --- | --- | --- |
+| Consult reassurance text | `clay-deep` on `gold` | 3.82:1 | 4.5:1 |
+
+Sage was deepened in December 2026 (`#6c8c84` → `#58726b`, same hue) at the
+client's request, so section labels now pass: 5.03:1 on paper, 4.63:1 on sand.
+No sage clears 4.5:1 on gold, so the section label on the gold consultation
+band uses ink (5.52:1). A greener "Meadow" sage was explored earlier and not
+adopted; it lives in the initial commit.
+
+--- | --- | --- | --- |
 | Section labels | `sage` on `paper` | 3.55:1 | 4.5:1 |
 | Section labels | `sage` on `sand` | 3.26:1 | 4.5:1 |
 | Section labels, consult band | `sage` on `gold` | 1.67:1 | 4.5:1 |
@@ -126,14 +134,22 @@ and not adopted; it lives in the initial commit if it is ever wanted back.
 
 ## Routes
 
-- `/` — the homepage, and currently the only page.
+- `/` — the homepage: hero, Areas of Focus (`#treatments`), Services
+  (`#services`) and the consultation form (`#consultation`).
+- `/about`, `/areas-of-focus`, `/my-approach`, `/fees`, `/faq` — content pages, framed by
+  `PageShell` in `app/_components/site-chrome.tsx`.
+- `/privacy`, `/terms` — policy pages in their own lean `LegalShell`.
 - `/robots.txt`, `/sitemap.xml` — generated from `app/robots.ts` and
-  `app/sitemap.ts`; both read `NEXT_PUBLIC_SITE_URL`.
+  `app/sitemap.ts`; both read `NEXT_PUBLIC_SITE_URL`. Add new pages to the
+  sitemap.
 
-The My Approach, About, Fees & Insurance and FAQ sections came off the
-homepage in December 2026 and will return as their own pages. They are kept,
-with current copy ($225 session fee, Aetna and United Healthcare accepted), in
-`app/_components/page-sections.tsx`; their styles are still in `globals.css`.
+The header tabs, footer and closing consultation band are shared from
+`site-chrome.tsx`; edit the menu in `navItems` there. Services is a homepage
+anchor; the other five tabs are pages. The homepage keeps a short Areas of
+Focus section (the four areas with element icons) that links to the full
+`/areas-of-focus` page, where each area has its own alternating row. Below 1180px the
+tabs drop to a second, sideways-scrolling row under the brand.
+
 The services band photo is the client's poppies image, served locally from
 `public/images/`.
 

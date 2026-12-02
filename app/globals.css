@@ -28,7 +28,7 @@
   --color-gold: #dfa35b;
   --color-gold-bright: #e7b374;
   --color-gold-soft: #efc98a;
-  --color-sage: #6c8c84;
+  --color-sage: #58726b; /* deepened Dec 2026 from #6c8c84: clears 4.5:1 on paper and sand */
   --color-sage-soft: #9db2ad;
 
   /* Pale accents : the versions to use on any dark ground (ink or ink-soft).
@@ -70,7 +70,7 @@
   .site-nav nav { display: flex; min-width: 0; justify-content: center; gap: clamp(12px, 1.35vw, 26px); }
   .site-nav nav a { position: relative; padding: 11px 0; white-space: nowrap; font: 500 clamp(14px, 1.05vw, 16px)/1 var(--font-body); letter-spacing: .035em; }
   .site-nav nav a::after { content: ''; position: absolute; bottom: 3px; left: 0; width: 100%; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .3s ease; }
-  .site-nav nav a:hover::after, .site-nav nav a:focus-visible::after { transform: scaleX(1); }
+  .site-nav nav a:hover::after, .site-nav nav a:focus-visible::after, .site-nav nav a[aria-current="page"]::after { transform: scaleX(1); }
   .site-nav > .button { justify-self: end; min-height: 50px; padding: 0 22px; font-size: 13px; gap: 14px; }
   .button { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 52px; padding: 0 24px; border: 0; border-radius: 2px; font: 600 12px/1 var(--font-body); letter-spacing: .095em; text-transform: uppercase; cursor: pointer; transition: transform .3s ease, box-shadow .3s ease, background .3s ease; }
   .button:hover { transform: translateY(-2px); box-shadow: 0 12px 28px color-mix(in srgb, var(--color-shadow) 16%, transparent); }
@@ -91,8 +91,8 @@
   .hero-line--3 { animation-delay: .52s; }
   .hero-line--4 { animation-delay: .68s; }
   @keyframes hero-breathe { to { opacity: 1; transform: translateY(0); } }
-  .section-heading h2 { margin-bottom: 28px; font: 300 clamp(42px, 4.2vw, 62px)/1.05 var(--font-display); letter-spacing: -.03em; }
-  .section-heading h2 em { font-weight: 300; }
+  .section-heading h1, .section-heading h2 { margin-bottom: 28px; font: 300 clamp(42px, 4.2vw, 62px)/1.05 var(--font-display); letter-spacing: -.03em; }
+  .section-heading h1 em, .section-heading h2 em { font-weight: 300; }
   .section-heading > p:last-child { max-width: 450px; color: var(--color-clay); font-size: 18px; }
   .form-success { min-height: 330px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 36px; border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; }
   .form-success__mark { display: grid; place-items: center; width: 50px; height: 50px; margin-bottom: 24px; border: 1px solid currentColor; border-radius: 50%; }
@@ -140,6 +140,11 @@
   .footer-label { margin-bottom: 22px !important; opacity: .56; font: 600 11px/1 var(--font-body) !important; letter-spacing: .14em; text-transform: uppercase; }
   .footer-brand h2 { margin: 14px 0 7px; font-weight: 400; }
   .footer-brand p { opacity: .65; font-size: 14px !important; line-height: 1.6 !important; }
+  /* The practice's tagline, set as in the logo lockup: spaced Inter capitals.
+     Needs !important in this layer to beat the rule above (a utility's
+     !important would lose to it). The logo's taupe is too faint on ink, so it
+     uses the warm light tone of the rest of the footer text. */
+  .sunlit-footer .footer-brand .footer-tagline { margin: 4px 0 18px; opacity: 1; color: color-mix(in srgb, var(--color-paper) 78%, transparent); font: 500 13px/1.4 var(--font-body) !important; letter-spacing: .24em; text-transform: uppercase; }
   .footer-bottom { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr 1fr; padding-top: 26px; border-top: 1px solid currentColor; font-size: 11px; letter-spacing: .04em; opacity: .58; }
   .footer-bottom span:nth-child(2) { text-align: center; }
   .footer-legal-links { display: inline-flex; gap: 16px; justify-content: center; }
@@ -164,13 +169,13 @@
   .sunlit-treatments .section-heading h2 { margin-top: -12px; }
   .treatment-list { border-top: 1px solid var(--color-line-soft); }
   .treatment-list article { display: grid; grid-template-columns: 70px .75fr 1.65fr .75fr; gap: 35px; align-items: start; padding: 38px 0; border-bottom: 1px solid var(--color-line-soft); }
-  .treatment-list article > .treatment-icon { display: block; color: var(--color-sage); }
+  .treatment-list article > .treatment-icon { display: block; color: var(--color-gold); }
   .treatment-list h3 { margin: 0; font: 400 31px/1.15 var(--font-display); }
   .treatment-list p { margin: 0; color: var(--color-ink-soft); font-size: 16px; }
   .treatment-list a { justify-self: end; padding-top: 8px; color: var(--color-clay); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
   .sunlit-modalities { position: relative; padding-top: 145px; padding-bottom: 155px; background: var(--color-paper); }
   .modalities-intro { width: 50%; margin-bottom: 70px; }
-  .modalities-intro h2 { margin: 18px 0 25px; font: 300 clamp(46px, 4.9vw, 70px)/1 var(--font-display); letter-spacing: -.04em; }
+  .modalities-intro h1, .modalities-intro h2 { margin: 18px 0 25px; font: 300 clamp(46px, 4.9vw, 70px)/1 var(--font-display); letter-spacing: -.04em; }
   .modalities-intro > p:last-child { max-width: 570px; color: var(--color-clay); font-size: 17px; }
   .modality-cards { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--color-line); border-bottom: 1px solid var(--color-line); }
   .modality-cards article { min-height: 360px; padding: 40px 4vw 36px 0; border-right: 1px solid var(--color-line); }
@@ -220,8 +225,10 @@
   .sunlit-consult .consult-form { padding-top: 10px; }
   .sunlit-consult .consult-form input, .sunlit-consult .consult-form textarea { border-bottom-color: color-mix(in srgb, var(--color-ink) 50%, transparent); }
   .sunlit-consult .form-submit p { color: var(--color-clay-deep); }
+  /* No sage clears 4.5:1 on gold, so the label on the gold band is ink. */
+  .sunlit-consult .eyebrow { color: var(--color-ink); }
   .sunlit-faq { display: grid; grid-template-columns: .72fr 1.28fr; gap: 10vw; padding-top: 140px; padding-bottom: 150px; background: var(--color-sand); }
-  .sunlit-faq .section-heading h2 { margin-top: 24px; }
+  .sunlit-faq .section-heading h1, .sunlit-faq .section-heading h2 { margin-top: 24px; }
   .sunlit-faq .section-heading .text-link { margin-top: 20px; }
   .sunlit-footer { display: grid; grid-template-columns: 1.4fr repeat(3, .65fr); gap: 6vw; padding: 95px var(--pad) 28px; background: var(--color-ink); color: var(--color-paper); }
   .sunlit-footer .footer-brand h2 { font: 300 38px var(--font-display); }
@@ -234,8 +241,11 @@
   .sunlit-footer .footer-bottom { margin-top: 34px; }
 
   @media (max-width: 1180px) {
-    .site-nav { grid-template-columns: 1fr auto; }
-    .site-nav nav { display: none; }
+    /* Too narrow for the tabs beside the brand: they drop to a second row
+       that scrolls sideways, so every page stays one tap away on phones. */
+    .site-nav { grid-template-columns: 1fr auto; row-gap: 6px; padding-bottom: 0; }
+    .site-nav nav { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; gap: 24px; margin: 0 calc(var(--pad) * -1); padding: 0 var(--pad) 4px; overflow-x: auto; scrollbar-width: none; }
+    .site-nav nav::-webkit-scrollbar { display: none; }
     .sunlit-hero { grid-template-columns: 1fr; }
     .treatment-list article { grid-template-columns: 45px .8fr 1.4fr; }
     .treatment-list article a { display: none; }
@@ -287,7 +297,7 @@
      the button ran over "Psy.D.". The lockup tightens and the button label
      wraps onto two lines inside a fixed width, so neither can overlap. */
   @media (max-width: 560px) {
-    .site-nav { gap: 10px; min-height: 80px; padding-top: 10px; padding-bottom: 10px; }
+    .site-nav { gap: 10px; min-height: 80px; padding-top: 10px; }
     .site-brand { gap: 10px; width: auto; min-width: 0; }
     /* Prefixed with .site-nav to outrank the lockup rules further down. */
     .site-nav .site-brand .sun-mark { width: 34px; height: 34px; }
@@ -457,7 +467,7 @@
     padding-bottom: 150px;
     background: var(--color-paper);
   }
-  .sunlit-fees .section-heading h2 { margin-bottom: 22px; }
+  .sunlit-fees .section-heading h1, .sunlit-fees .section-heading h2 { margin-bottom: 22px; }
   .fees-body { display: flex; flex-direction: column; gap: 62px; }
 
   /* -- Rates ---------------------------------------------------------------- */
@@ -488,7 +498,7 @@
   }
 
   /* -- Insurance ------------------------------------------------------------ */
-  .insurance h3 { margin: 0 0 10px; font: 400 22px/1.2 var(--font-display); }
+  .insurance h2, .insurance h3 { margin: 0 0 10px; font: 400 22px/1.2 var(--font-display); }
   .insurance > p {
     max-width: 52ch;
     margin: 0 0 26px;

@@ -1,8 +1,10 @@
 /**
- * Line icons for the Areas of Focus list. Drawn on a 32px grid with a single
- * 1.5px stroke in currentColor, so they pick up the sage of the list markers
- * and stay legible as graphics (sage on sand clears the 3:1 non-text target).
- * They sit beside a visible heading, so they are decorative to screen readers.
+ * Element icons for the Areas of Focus list, drawn after the sun logo: a ring
+ * holding a triangle, and for earth and air a bar that runs out past the ring
+ * the way the logo's line does. The triangles are the classical element
+ * symbols: fire up, water down, air up with a bar, earth down with a bar.
+ * Gold like the logo; they sit beside a visible heading, so they are
+ * decorative to screen readers.
  */
 type IconProps = { className?: string };
 
@@ -24,45 +26,44 @@ function Icon({ className = '', children }: IconProps & { children: React.ReactN
   );
 }
 
-/** Trauma & Healing: a seedling rising from the ground. */
-export function SproutIcon(props: IconProps) {
+/** Trauma & Healing, earth: a downward triangle with a bar, grounding. */
+export function EarthIcon(props: IconProps) {
   return (
     <Icon {...props}>
-      <path d="M16 28V14.5" />
-      <path d="M16 18c0-6.5 4-10.5 11-10.5 0 7-4 10.5-11 10.5Z" />
-      <path d="M16 14.5C16 9 12.5 5 5.5 5c0 6.5 3.5 9.5 10.5 9.5Z" />
-      <path d="M8.5 28h15" />
+      <circle cx="16" cy="16" r="10.5" />
+      <path d="M9.6 12.3h12.8L16 23.4Z" />
+      <path d="M2 16.6h28" />
     </Icon>
   );
 }
 
-/** OCD: a loop of repetition left open, the cycle loosening. */
-export function OpenLoopIcon(props: IconProps) {
+/** OCD, water: a downward triangle, letting thoughts flow through. */
+export function WaterIcon(props: IconProps) {
   return (
     <Icon {...props}>
-      <path d="M16 16c-2.6-3.6-4.6-5.5-7.5-5.5a5.5 5.5 0 0 0 0 11c2.9 0 4.9-1.9 7.5-5.5s4.6-5.5 7.5-5.5a5.5 5.5 0 0 1 5.2 3.8" />
+      <circle cx="16" cy="16" r="10.5" />
+      <path d="M9.6 12.3h12.8L16 23.4Z" />
     </Icon>
   );
 }
 
-/** Identity development: a figure held inside a circle of its own. */
-export function SelfIcon(props: IconProps) {
+/** Identity & Self-Discovery, fire: an upward triangle, the inner spark. */
+export function FireIcon(props: IconProps) {
   return (
     <Icon {...props}>
-      <circle cx="16" cy="16" r="12" />
-      <circle cx="16" cy="12.5" r="3.5" />
-      <path d="M9.5 24.5c1.2-3.6 3.6-5.5 6.5-5.5s5.3 1.9 6.5 5.5" />
+      <circle cx="16" cy="16" r="10.5" />
+      <path d="M9.6 19.7h12.8L16 8.6Z" />
     </Icon>
   );
 }
 
-/** Life transitions: a path that bends and continues forward. */
-export function PathIcon(props: IconProps) {
+/** Life Transitions, air: an upward triangle with a bar, change in motion. */
+export function WindIcon(props: IconProps) {
   return (
     <Icon {...props}>
-      <path d="M4 27c7 0 7-9 12-9s5-11 12-11" />
-      <path d="M23.5 3.5 28 7l-3.5 4.5" />
-      <circle cx="4" cy="27" r="1.75" fill="currentColor" stroke="none" />
+      <circle cx="16" cy="16" r="10.5" />
+      <path d="M9.6 19.7h12.8L16 8.6Z" />
+      <path d="M2 15.4h28" />
     </Icon>
   );
 }
