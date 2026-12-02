@@ -140,6 +140,9 @@
   .footer-label { margin-bottom: 22px !important; opacity: .56; font: 600 11px/1 var(--font-body) !important; letter-spacing: .14em; text-transform: uppercase; }
   .footer-brand h2 { margin: 14px 0 7px; font-weight: 400; }
   .footer-brand p { opacity: .65; font-size: 14px !important; line-height: 1.6 !important; }
+  /* The practice's tagline. Needs !important in this layer to beat the rule
+     above (a utility's !important would lose to it); pale gold on ink. */
+  .sunlit-footer .footer-brand .footer-tagline { margin: 2px 0 16px; opacity: 1; color: var(--color-gold-pale); font: italic 300 21px/1.35 var(--font-display) !important; letter-spacing: .01em; }
   .footer-bottom { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr 1fr; padding-top: 26px; border-top: 1px solid currentColor; font-size: 11px; letter-spacing: .04em; opacity: .58; }
   .footer-bottom span:nth-child(2) { text-align: center; }
   .footer-legal-links { display: inline-flex; gap: 16px; justify-content: center; }

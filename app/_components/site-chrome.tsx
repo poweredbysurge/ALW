@@ -72,7 +72,12 @@ export function ConsultCta() {
 export function SiteFooter() {
   return (
     <footer className="sunlit-footer" id="footer">
-      <div className="footer-brand"><SunMark /><h2>Aligned Within</h2><p>Ellie Wheeler, Psy.D.<br />Clinical Psychologist</p></div>
+      <div className="footer-brand">
+        <SunMark />
+        <h2>Aligned Within</h2>
+        <p className="footer-tagline">Heal. Grow. Align.</p>
+        <p>Ellie Wheeler, Psy.D.<br />Clinical Psychologist</p>
+      </div>
       <div>
         <p className="footer-label">Practice</p>
         <Link href="/about">About</Link>
