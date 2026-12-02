@@ -161,48 +161,29 @@ publish it. Keep it in step with the `@theme` block when tokens change.
 
 ---
 
-## Consultation form
+## Consultation requests
 
-`app/api/contact/route.ts` posts to Resend over its REST API (fetch, no SDK)
-and emails `CONTACT_TO_EMAIL`, defaulting to ellie@alignedwithinpsych.com, with
-`reply_to` set to the sender so a reply reaches them directly. The notification
-template is `app/_emails/inquiry.ts`; it is the one place hardcoded hex values
-are correct, because email clients do not support CSS custom properties.
+Since December 2026 the site has no form of its own. Consultation requests go
+to the practice's **SimplePractice** contact form,
+`https://ellie-wheeler.clientsecure.me/contact-widget` (`CONTACT_URL` in
+`site-chrome.tsx`), linked from the homepage contact section and the closing
+band on every page. It opens in a new tab.
 
-`CONTACT_FROM_EMAIL` is only the envelope sender and must sit on a domain
-verified in Resend. It currently uses `updates.thesurgeagency.com`, the
-agency's own notification domain, because this is an internal alert rather
-than mail to a client's audience. It is not where replies go.
+Why: requests can carry health information. The old route sent them through
+Resend, which does not sign a BAA, so it could not be HIPAA covered.
+SimplePractice is covered by the practice's BAA, and requests land in its
+Inquiries page. Do not reintroduce a site-hosted form that emails enquiry
+content. If the practice moves to SimplePractice's Plus plan, the contact form
+widget can be embedded inline instead of linked.
 
-The route answers success **only** when Resend accepts the message. Keep it
-that way: on a therapy practice site a false success means someone believes a
-private note was delivered when nothing was sent.
-
-**Open question about sensitive information.** The form invites people to
-describe what they want support with, so submissions can carry health
-information. Two things to confirm before launch, neither of which is a code
-change:
-
-1. Confirm the mailbox is covered. alignedwithinpsych.com on Google Workspace
-   or Microsoft 365 can be covered by a signed BAA; a consumer account on a
-   free tier cannot, whatever the address looks like.
-2. Confirm directly with Resend whether a BAA is available on the plan in use.
-   Resend is the transit leg, and it holds message content in its logs.
-
-If a BAA is not in place on both legs, the options are to keep the form to
-contact details only and move the clinical conversation to a compliant intake
-tool, or to move the whole form to a platform that will sign one. Flag this to
-the client rather than deciding it here.
+The SMS consent disclosure still sits under the contact panel, verbatim.
 
 ---
 
 ## Before launch
 
-- **Set `RESEND_API_KEY` in Vercel.** Without it the form returns 503 and
-  shows an error; it never reports a false success.
-- **Verify a sending domain in Resend** and point `CONTACT_FROM_EMAIL` at it.
-  Until then `onboarding@resend.dev` works for testing only.
-- **Decide how consultation messages are handled.** See the note below.
 - Set `NEXT_PUBLIC_SITE_URL` in Vercel — it backs `metadataBase`, the canonical
   link, and OG tags.
+- `RESEND_API_KEY`, `CONTACT_TO_EMAIL` and `CONTACT_FROM_EMAIL` are no longer
+  used and can be deleted from Vercel.
 - Footer links to Privacy / Terms / Accessibility have no destination pages.

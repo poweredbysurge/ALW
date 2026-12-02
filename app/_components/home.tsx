@@ -2,11 +2,11 @@ import Image from 'next/image';
 import Link from 'next/link';
 
 import { EarthIcon, FireIcon, WaterIcon, WindIcon } from './focus-icons';
-import { SiteFooter, SiteHeader } from './site-chrome';
+import { CONTACT_URL, SiteFooter, SiteHeader } from './site-chrome';
 import { SmsConsent } from './sms-consent';
 import { SunMark } from './sun-mark';
 
-import { ConsultationForm, Experience } from '../experience';
+import { Experience } from '../experience';
 
 export function Home() {
   return (
@@ -122,7 +122,18 @@ export function Home() {
           <div className="consult-reassurance"><SunMark /><span>No commitment.<br />Just a human conversation.</span></div>
         </div>
         <div data-reveal>
-          <ConsultationForm />
+          <div className="border-y border-ink/30 py-10">
+            <h3 className="m-0 mb-4 font-display text-[30px] leading-tight font-light">Send a secure message</h3>
+            <p className="mb-8 max-w-[520px] text-[17px]">
+              Share a little about what brings you here through my secure client portal. It takes a few minutes, your message comes straight to me, and I reply within 1 to 2 business days.
+            </p>
+            <a className="button button--dark" href={CONTACT_URL} target="_blank" rel="noopener noreferrer">
+              Request a free consultation <span aria-hidden="true">↗</span>
+            </a>
+            <p className="mt-4 mb-0 text-[14px] text-ink">
+              Opens a private, HIPAA-compliant form from SimplePractice in a new tab.
+            </p>
+          </div>
           <p className="consult-phone">Prefer to talk? Call <a href="tel:+16193049955">(619) 304-9955</a>.</p>
           <SmsConsent className="sms-consent--form" />
         </div>
