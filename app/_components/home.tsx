@@ -109,7 +109,7 @@ export function Home() {
           <h2>Therapy that meets you where you are.</h2>
           <p className="mb-11 max-w-[560px] text-[17px] text-paper/85">Located in Bay Park, I offer in-person psychotherapy to individuals in San Diego and surrounding communities, including La Jolla, Clairemont, Mission Valley, College Area, Kearny Mesa, University City, Hillcrest, and Pacific Beach.</p>
           <div className="service-row"><span>01</span><div><h3>Individual therapy</h3><p>One-to-one psychotherapy shaped around your needs, pace, and hopes for change.</p></div></div>
-          <div className="service-row"><span>02</span><div><h3>In-person in Bay Park</h3><p>A private, calming office at 4305 Gesner St, San Diego, CA 92117.</p></div></div>
+          <div className="service-row"><span>02</span><div><h3>In-Person in San Diego, CA</h3><p>A private, calming office at 4305 Gesner St, San Diego, CA 92117.</p></div></div>
           <div className="service-row"><span>03</span><div><h3>Telehealth across California</h3><p>Secure video sessions for clients located anywhere in California.</p></div></div>
         </div>
       </section>
