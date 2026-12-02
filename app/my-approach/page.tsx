@@ -5,7 +5,7 @@ import { PageShell } from '../_components/site-chrome';
 export const metadata: Metadata = {
   title: 'My Approach',
   description:
-    'An integrative, evidence-based approach to therapy in San Diego, drawing on psychodynamic therapy, Acceptance and Commitment Therapy, and ERP.',
+    'An integrative, evidence-based approach to psychotherapy in San Diego, drawing on psychodynamic therapy, attachment theory, Acceptance and Commitment Therapy, and ERP for OCD treatment.',
   alternates: { canonical: '/my-approach' },
 };
 
@@ -28,10 +28,13 @@ export default function ApproachPage() {
               Together, we can turn that insight into meaningful action and create changes that feel authentic to who you are and how you want to live.
             </p>
             <p className={body}>
-              My approach is integrative and grounded in evidence-based therapy. I draw primarily from psychodynamic therapy and Acceptance and Commitment Therapy (ACT), while incorporating relational, mindfulness-based, and mind-body approaches. I believe our experiences are shaped not only by our thoughts and emotions, but also by our relationships, histories, and the ways we experience the world through our bodies.
+              My approach is integrative and grounded in evidence-based therapy. I draw primarily from psychodynamic therapy and Acceptance and Commitment Therapy (ACT), while incorporating relational, attachment-based, mindfulness-based, and mind-body approaches. I believe our experiences are shaped not only by our thoughts and emotions, but also by our relationships, histories, and the ways we experience the world through our bodies.
             </p>
             <p className={body}>
               I value creating a therapeutic space that feels warm, authentic, and accepting, where you can explore difficult experiences, develop a deeper understanding of yourself, and move toward meaningful change at a pace that feels right for you.
+            </p>
+            <p className={body}>
+              Wherever you are on your journey, my hope is that therapy leaves you with more self-compassion, confidence, and a genuine sense of empowerment in your own life.
             </p>
           </div>
         </div>

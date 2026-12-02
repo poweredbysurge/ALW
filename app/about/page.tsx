@@ -6,7 +6,7 @@ import { PageShell } from '../_components/site-chrome';
 export const metadata: Metadata = {
   title: 'About Dr. Wheeler',
   description:
-    'Ellie Wheeler, Psy.D. is a licensed clinical psychologist in San Diego, California, trained in psychodynamic therapy, ACT, and ERP for OCD.',
+    'Ellie Wheeler, Psy.D. is a licensed clinical psychologist and OCD therapist in San Diego, California, offering psychotherapy grounded in psychodynamic therapy, ACT, attachment theory, and ERP for OCD.',
   alternates: { canonical: '/about' },
 };
 
@@ -47,6 +47,9 @@ export default function AboutPage() {
           </p>
           <p className={body}>
             I have a particular interest in identity development, personal growth, and the ways our experiences and relationships shape who we become. I also value working with culturally diverse individuals, including LGBTQIA+ individuals, immigrants, and healthcare professionals, and recognize the importance of understanding each person’s unique cultural, relational, and lived experiences.
+          </p>
+          <p className={body}>
+            I also enjoy supporting healthcare professionals and others in leadership roles who are navigating imposter syndrome, self-doubt, and the pressure to hold it all together.
           </p>
 
           <h2 className={heading}>My Training &amp; Background</h2>

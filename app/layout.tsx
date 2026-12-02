@@ -20,7 +20,7 @@ const inter = Inter({
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://alignedwithin.com';
 const TITLE = 'Aligned Within · Ellie Wheeler, Psy.D.';
 const DESCRIPTION =
-  'Clinical psychology in San Diego, California. Therapy for trauma, OCD, identity, and life transitions, in person and via telehealth across California.';
+  'Psychotherapy in San Diego, California with Ellie Wheeler, Psy.D.: an anxiety therapist and OCD therapist offering therapy for complex trauma, identity, relationships, and life changes, in person and via telehealth across California.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

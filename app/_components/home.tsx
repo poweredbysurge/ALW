@@ -26,7 +26,7 @@ export function Home() {
             <span className="hero-line hero-line--3">in your life is <em>out of alignment?</em></span>
           </h1>
           <p className="hero-intro hero-line hero-line--4">
-            You may know something needs to change without knowing where to begin.
+            You may be feeling lost, or know something needs to change without knowing where to begin.
             Therapy can be a place to listen inward, understand what shaped you, and move toward a life that feels more fully your own.
           </p>
           <div className="hero-actions hero-line hero-line--4">
@@ -53,7 +53,7 @@ export function Home() {
       <section className="intro-statement section-pad" data-reveal>
         <p className="eyebrow">A place to realign</p>
         <h2>You don’t need to become someone new.<br />You may need room to hear yourself again.</h2>
-        <p>As a San Diego psychologist, Ellie offers thoughtful, collaborative therapy for the moments when old ways of coping no longer fit, and something more honest is asking to emerge.</p>
+        <p>As a San Diego psychologist, Ellie offers thoughtful, collaborative psychotherapy for the moments when old ways of coping no longer fit, and something more genuine is asking to emerge.</p>
       </section>
 
       <section className="sunlit-treatments section-pad" id="treatments">
@@ -66,25 +66,25 @@ export function Home() {
           <article data-reveal style={{ '--delay': '0ms' } as React.CSSProperties}>
             <span className="treatment-icon"><EarthIcon className="size-10" /></span>
             <h3>Trauma &amp; Healing</h3>
-            <p>Trauma can leave you braced for danger, whether it came from one experience or unfolded over time. Trauma therapy offers a steady place to understand these patterns, build a sense of safety, and reconnect with parts of yourself that had to go quiet.</p>
+            <p>Trauma can leave you braced for danger, whether it came from one experience or unfolded over time, as with complex trauma and childhood trauma. Trauma therapy offers a steady place to understand these patterns, build a sense of safety, and reconnect with parts of yourself that had to go quiet.</p>
             <a href="#consultation">Learn about trauma therapy <span aria-hidden="true">↗</span></a>
           </article>
           <article data-reveal style={{ '--delay': '90ms' } as React.CSSProperties}>
             <span className="treatment-icon"><WaterIcon className="size-10" /></span>
             <h3>OCD</h3>
-            <p>Intrusive thoughts and compulsions can make your world feel painfully small. OCD therapy helps you relate differently to uncertainty, loosen the cycle, and make more room for the life you value.</p>
+            <p>Intrusive thoughts and compulsions can make your world feel painfully small. As an OCD therapist trained in ERP, I offer OCD treatment, including for relationship OCD (ROCD), that helps you relate differently to uncertainty, loosen the cycle, and make more room for the life you value.</p>
             <a href="#consultation">Ask about OCD therapy <span aria-hidden="true">↗</span></a>
           </article>
           <article data-reveal style={{ '--delay': '180ms' } as React.CSSProperties}>
             <span className="treatment-icon"><FireIcon className="size-10" /></span>
             <h3>Identity &amp; Self-Discovery</h3>
-            <p>Sometimes the roles, expectations, and identities we’ve carried can make it difficult to know what truly feels like you. Together, we can explore your identity, including gender, sexuality, values, and purpose, with curiosity and create a life that feels more authentic to who you are.</p>
+            <p>Sometimes the roles, expectations, and identities we’ve carried can make it difficult to know what truly feels like you. Together, we can explore your identity, including gender, sexuality, values, and purpose, with curiosity and create a life of greater authenticity, purpose, and belonging.</p>
             <a href="#consultation">Begin the conversation <span aria-hidden="true">↗</span></a>
           </article>
           <article data-reveal style={{ '--delay': '270ms' } as React.CSSProperties}>
             <span className="treatment-icon"><WindIcon className="size-10" /></span>
             <h3>Life Transitions &amp; Adjustment</h3>
-            <p>Relationship endings, disconnection, recovery, starting college, graduate school, or university, and other major changes can unsettle your sense of self. Therapy creates space to grieve what is ending, find your footing, and move forward by your own values.</p>
+            <p>Relationship endings, disconnection, recovery, starting college or graduate school, being a parent, and other life changes can leave you feeling uncertain and unsettle your sense of self. Therapy creates space to grieve what is ending, find your footing, and move forward by your own values.</p>
             <a href="#consultation">Find support through change <span aria-hidden="true">↗</span></a>
           </article>
         </div>
